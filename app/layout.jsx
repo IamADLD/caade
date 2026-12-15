@@ -67,7 +67,7 @@ export default function RootLayout({ children }) {
     <html lang="ar" dir="rtl">
       <head>
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(organizationSchema) }} />
-        <link rel="stylesheet" href="/site.css?v=responsive-20261119" />
+        <link rel="stylesheet" href="/site.css?v=header-nav-backdrop-20261215" />
         <link rel="stylesheet" href="/subpage.css?v=responsive-20261119" />
       </head>
       <body>{children}</body>
