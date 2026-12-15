@@ -2415,7 +2415,15 @@ main>section:not(.hero):not(.stories-section){background-color:rgba(248,243,233,
   line-height:1.7;
 }
 .footer-identity>p {color:#c3d0c2}
-.footer-sitemap nav {gap:9px 10px}
+.footer-sitemap nav {
+  position:relative;
+  z-index:1;
+  gap:9px 10px;
+  padding:10px;
+  border:1px solid rgba(255,255,255,.1);
+  border-radius:12px;
+  background:rgba(0,0,0,.42);
+}
 .footer-sitemap nav a {
   padding:8px 10px;
   border:1px solid transparent;
