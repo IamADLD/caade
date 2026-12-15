@@ -2434,7 +2434,7 @@ main>section:not(.hero):not(.stories-section){background-color:rgba(248,243,233,
   padding:8px 10px;
   border:1px solid transparent;
   border-radius:9px;
-  background:rgba(0,0,0,.38);
+  background:rgba(0,0,0,.42);
   color:#d1ddcf;
   text-decoration:none;
   transition:background .18s ease,border-color .18s ease,color .18s ease;
